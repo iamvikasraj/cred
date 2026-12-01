@@ -30,7 +30,7 @@ struct TabContent: View {
     var body: some View {
         ZStack {
             pane(.home) { HomeView() }
-            pane(.cards) { cardView() }
+            pane(.cards) { cardView() } 
             pane(.scan) { scanView() }
             pane(.rewards) { rewards() }
             pane(.more) { more() }
